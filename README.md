@@ -36,7 +36,7 @@ If you :bust_in_silhouette: or your company :office: have benefited from my work
 
 #### 🔭 Latest releases I've contributed to
 
-- [estahn/k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) ([v1.6.11](https://github.com/estahn/k8s-image-swapper/releases/tag/v1.6.11), 5 days ago) - Mirror images into your own registry and swap image references automatically.
+- [estahn/k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) ([v1.6.11](https://github.com/estahn/k8s-image-swapper/releases/tag/v1.6.11), 6 days ago) - Mirror images into your own registry and swap image references automatically.
 - [estahn/hass-brunner](https://github.com/estahn/hass-brunner) ([v0.1.4](https://github.com/estahn/hass-brunner/releases/tag/v0.1.4), 3 weeks ago) - Home Assistant integration for BRUNNER heating systems (BWP heat pump, EOS, BHZ) via the touchdisplay&#39;s local VNC — no cloud, no Modbus board
 
 #### 📜 My recent blog posts
