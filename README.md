@@ -18,7 +18,7 @@ If you :bust_in_silhouette: or your company :office: have benefited from my work
 
 #### 👷 Check out what I'm currently working on
 
-- [estahn/hass-brunner](https://github.com/estahn/hass-brunner) - Home Assistant integration for BRUNNER heating systems (BWP heat pump, EOS, BHZ) via the touchdisplay&#39;s local VNC — no cloud, no Modbus board (4 weeks ago)
+- [estahn/hass-brunner](https://github.com/estahn/hass-brunner) - Home Assistant integration for BRUNNER heating systems (BWP heat pump, EOS, BHZ) via the touchdisplay&#39;s local VNC — no cloud, no Modbus board (1 month ago)
 - [estahn/k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) - Mirror images into your own registry and swap image references automatically. (11 months ago)
 
 #### 🌱 My latest projects
@@ -37,7 +37,7 @@ If you :bust_in_silhouette: or your company :office: have benefited from my work
 #### 🔭 Latest releases I've contributed to
 
 - [estahn/k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) ([v1.6.11](https://github.com/estahn/k8s-image-swapper/releases/tag/v1.6.11), 1 week ago) - Mirror images into your own registry and swap image references automatically.
-- [estahn/hass-brunner](https://github.com/estahn/hass-brunner) ([v0.1.4](https://github.com/estahn/hass-brunner/releases/tag/v0.1.4), 4 weeks ago) - Home Assistant integration for BRUNNER heating systems (BWP heat pump, EOS, BHZ) via the touchdisplay&#39;s local VNC — no cloud, no Modbus board
+- [estahn/hass-brunner](https://github.com/estahn/hass-brunner) ([v0.1.4](https://github.com/estahn/hass-brunner/releases/tag/v0.1.4), 1 month ago) - Home Assistant integration for BRUNNER heating systems (BWP heat pump, EOS, BHZ) via the touchdisplay&#39;s local VNC — no cloud, no Modbus board
 
 #### 📜 My recent blog posts
 
