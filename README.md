@@ -18,8 +18,8 @@ If you :bust_in_silhouette: or your company :office: have benefited from my work
 
 #### 👷 Check out what I'm currently working on
 
-- [estahn/k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) - Mirror images into your own registry and swap image references automatically. (5 days ago)
-- [estahn/charts](https://github.com/estahn/charts) - estahn&#39;s Helm Chart Repository (5 days ago)
+- [estahn/k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) - Mirror images into your own registry and swap image references automatically. (6 days ago)
+- [estahn/charts](https://github.com/estahn/charts) - estahn&#39;s Helm Chart Repository (6 days ago)
 - [estahn/hass-brunner](https://github.com/estahn/hass-brunner) - Home Assistant integration for BRUNNER heating systems (BWP heat pump, EOS, BHZ) via the touchdisplay&#39;s local VNC — no cloud, no Modbus board (1 week ago)
 
 #### 🌱 My latest projects
@@ -37,7 +37,7 @@ If you :bust_in_silhouette: or your company :office: have benefited from my work
 
 #### 🔭 Latest releases I've contributed to
 
-- [estahn/charts](https://github.com/estahn/charts) ([k8s-image-swapper-1.17.0](https://github.com/estahn/charts/releases/tag/k8s-image-swapper-1.17.0), 5 days ago) - estahn&#39;s Helm Chart Repository
+- [estahn/charts](https://github.com/estahn/charts) ([k8s-image-swapper-1.17.0](https://github.com/estahn/charts/releases/tag/k8s-image-swapper-1.17.0), 6 days ago) - estahn&#39;s Helm Chart Repository
 - [estahn/hass-brunner](https://github.com/estahn/hass-brunner) ([v1.1.0](https://github.com/estahn/hass-brunner/releases/tag/v1.1.0), 1 week ago) - Home Assistant integration for BRUNNER heating systems (BWP heat pump, EOS, BHZ) via the touchdisplay&#39;s local VNC — no cloud, no Modbus board
 - [estahn/k8s-image-swapper](https://github.com/estahn/k8s-image-swapper) ([v1.6.11](https://github.com/estahn/k8s-image-swapper/releases/tag/v1.6.11), 3 weeks ago) - Mirror images into your own registry and swap image references automatically.
 
